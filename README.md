@@ -72,7 +72,8 @@ When designing YaadLynk, I wanted the application to have its own identity while
 My initial wireframes were created using a simple sketch style to illustrate the layout, navigation, and main features of the application. My updated wireframes maintain this style while showing how the application has evolved throughout the course.
 
 
-![YaadLynk Wireframes](YaadLynk%20Current%20Wireframe%20Overview.png)
+![YaadLynk Wireframes]<img width="740" height="620 alt="image" src="https://github.com/user-attachments/assets/0d9402f4-e2a4-4003-97f5-c8cd5b95b1da" />
+
 
 ## VII. Development Progress and Changelog
 
