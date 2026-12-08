@@ -93,3 +93,4 @@ I also realized that bigger isn't always better. I would rather establish a soli
 - GitHub Repository: https://github.com/RootzNatty/Application-Development-Course
 - README: https://github.com/RootzNatty/Application-Development-Course/blob/main/README.md
 - Android APK: Pending completion and testing
+- GitHub Wiki: https://github.com/RootzNatty/Application-Development-Course/wiki
